@@ -89,3 +89,11 @@ msgstr ""
 msgctxt "view:product.product:"
 msgid "Plastic"
 msgstr "Plástico"
+
+msgctxt "field:purchase.line,manual_kg:"
+msgid "Manual Kg"
+msgstr "Manual Kg"
+
+msgctxt "model:account.plastic.fiscal.regime,string:"
+msgid "Account Plastic Fiscal Regime"
+msgstr "Régimen Fiscal Plástico"
